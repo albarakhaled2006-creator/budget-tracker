@@ -133,3 +133,11 @@ input:focus, select:focus, .btn:focus-visible { outline: 2px solid var(--leaf); 
   .record { grid-template-columns: minmax(0, 1fr) auto; }
   .record-tools { grid-column: 1 / -1; justify-content: flex-end; }
 }
+
+/* تحسينات اللمس على الجوال */
+@media (max-width: 560px) {
+  input:not([type="radio"]), select, textarea { font-size: 16px; min-height: 44px; }
+  button, .button { min-height: 44px; }
+  .kind span { min-height: 44px; }
+  .record-tools .btn { padding-inline: 16px; }
+}
